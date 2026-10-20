@@ -21,7 +21,7 @@ export interface SeasonalFlag {
 
 export const SEASONAL: { halloween: SeasonalFlag } = {
   halloween: {
-    enabled: true,
+    enabled: false,
     window: { start: "10-01", end: "11-02" },
   },
 };
