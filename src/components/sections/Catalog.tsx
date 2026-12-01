@@ -8,7 +8,7 @@ import { useState } from "react";
 import { useSeasonal } from "@/context/SeasonalContext";
 
 /* 8 productos = 2 filas × 4 cols en desktop */
-const GRID_PRODUCTS = ALL_PRODUCTS.slice(0, 8);
+const GRID_PRODUCTS = ALL_PRODUCTS.slice(0, 12);
 
 const getCategoryLabel = (id: string) =>
   CATEGORIES.find((c) => c.id === id)?.label ?? id;
