@@ -125,6 +125,7 @@ const RAW_PRODUCTS: Product[] = [
     featured:    true,
     inStock:     true,
     searchTags:  ["planta", "monstera", "decoracion", "hojas", "verde", "maceta", "escritorio", "deco"],
+    hidden:      true,
   },
   {
     id:          44,
