@@ -14,8 +14,8 @@ const links = {
   ],
   empresa: [
     { label: "Nosotros",  href: "/#nosotros" },
-    { label: "Contacto",  href: "/#contacto" },
-    { label: "Catálogo",  href: "/catalogo" },
+    { label: "Catálogo de precios", href: "/lista-de-precios" },
+    { label: "Productos",  href: "/catalogo" },
   ],
 };
 

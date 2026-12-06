@@ -109,6 +109,24 @@ const RAW_PRODUCTS: Product[] = [
 
   /* ── NUEVOS (los más recientes van primero) ────────── */
   {
+    id:          45,
+    name:        "Planta Monstera",
+    category:    "decoracion",
+    images:      ["/assets/catalog/monstera.png"],
+    price:       60,
+    shortDesc:   "Monstera impresa en 3D con hojas verdes y maceta, que no necesita riego.",
+    description: "Planta monstera impresa en 3D, con hojas en dos tonos de verde y maceta color madera. Decoración que nunca se marchita, ideal para tu escritorio o tu estante.",
+    material:    "PLA",
+    colors:      ["Verde / Madera"],
+    size:        "A consultar",
+    weight:      "A consultar",
+    time:        "3–5 días hábiles",
+    tag:         "Decoración",
+    featured:    true,
+    inStock:     true,
+    searchTags:  ["planta", "monstera", "decoracion", "hojas", "verde", "maceta", "escritorio", "deco"],
+  },
+  {
     id:          44,
     code:        "026",
     name:        "Organizador cables Varios",

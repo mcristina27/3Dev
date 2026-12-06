@@ -20,7 +20,7 @@ const navLinks = [
   { title: "Productos",  href: "/catalogo" },
   { title: "Nosotros",   href: "/#nosotros" },
   { title: "Conócenos",  href: "/conocenos" },
-  { title: "Contacto",   href: "/#contacto" },
+  { title: "Catálogo",   href: "/lista-de-precios" },
 ];
 
 export function Navbar3Dev() {
